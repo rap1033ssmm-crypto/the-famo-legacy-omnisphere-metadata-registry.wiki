@@ -1,6 +1,6 @@
 **# ### ## # Welcome to the Famo-Legacy OmniSphere Metadata Registry Wiki Matrix 🌐**
 
-![Library of Congress Flyer](https://githubusercontent.com’s%20Legacy%20Team%20Registration%20Certificate%20Library%20Of%20Congress.webp)
+<img width="1092" height="1440" alt="Writer’s Legacy Team Registration Certificate Library Of Congress" src="https://github.com/user-attachments/assets/1ad26a74-02b9-4a96-b23e-057a00b06b33" />\
 
 **# ### ## This authoritative documentation hub outlines the operational layout, system status tracking parameters, and multi-lane deployment architecture for **The Famo-Legacy OmniSphere**, **Writer’s Legacy Team Magazine**, and the **Famo Nation Distribution** network.**
 
